@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swara Patel | Researcher • Advocate • Entrepreneur</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary: #000; --secondary: #555; --accent: #007bff; --bg: #fff; --gray: #f9f9f9; }
+        body { font-family: 'Inter', sans-serif; margin: 0; color: var(--primary); background: var(--bg); line-height: 1.6; }
+        .container { max-width: 800px; margin: 0 auto; padding: 40px 20px; }
+        header { text-align: left; margin-bottom: 60px; }
+        h1 { font-size: 2.5rem; font-weight: 600; margin: 0; }
+        .subtitle { font-size: 1.1rem; color: var(--secondary); margin-top: 10px; }
+        .nav-links { margin-top: 20px; }
+        .nav-links a { text-decoration: none; color: var(--accent); margin-right: 15px; font-weight: 400; font-size: 0.9rem; }
+        section { margin-bottom: 50px; }
+        h2 { font-size: 1.4rem; font-weight: 600; border-bottom: 1px solid #eee; padding-bottom: 10px; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 1px; }
+        .item { margin-bottom: 25px; }
+        .item-title { font-weight: 600; font-size: 1.1rem; }
+        .item-meta { color: var(--secondary); font-size: 0.9rem; margin-bottom: 5px; }
+        .tags { display: flex; gap: 10px; margin-top: 5px; }
+        .tag { background: var(--gray); padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; color: var(--secondary); }
+        .highlight { color: var(--accent); font-weight: 600; }
+        footer { margin-top: 100px; font-size: 0.8rem; color: var(--secondary); border-top: 1px solid #eee; padding-top: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Swara Patel</h1>
+            <div class="subtitle">Researcher • Advocate • Entrepreneur</div>
+            <div class="nav-links">
+                <a href="#researcher">Research</a>
+                <a href="#advocate">Advocacy</a>
+                <a href="#entrepreneur">Entrepreneurship</a>
+                <a href="mailto:Swarap3109@gmail.com">Contact</a>
+            </div>
+        </header>
+
+        <section id="researcher">
+            <h2>🔬 Researcher</h2>
+            <div class="item">
+                <div class="item-title">National STEM Finalist & ISEF Researcher</div>
+                <div class="item-meta">2024 – Present</div>
+                <p>Developing novel <span class="highlight">polymicrobial fertilizers</span> to predict potato crop yield and investigating <span class="highlight">phytodesalination</span> in saltwater hydroponics. Published in <i>Environmental Chemistry and Ecotoxicology</i> (2025).</p>
+                <div class="tags">
+                    <span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">AAUS Scientific Diver</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="advocate">
+            <h2>📢 Advocate</h2>
+            <div class="item">
+                <div class="item-title">TEDx & UN General Assembly Speaker</div>
+                <div class="item-meta">Tampa, FL / NYC</div>
+                <p>Motivating youth to channelize climate anxiety into action. Communications Specialist for <span class="highlight">Climate Cardinals</span> North America, translating climate news beyond official UN languages.</p>
+            </div>
+            <div class="item">
+                <div class="item-title">GreyToGreen International & Youth Council</div>
+                <p>Media Liaison for 501(c)(3) protecting indigenous communities; planted <span class="highlight">100,000 native trees</span> in Guatemala.</p>
+            </div>
+        </section>
+
+        <section id="entrepreneur">
+            <h2>🌱 Entrepreneur</h2>
+            <div class="item">
+                <div class="item-title">CEO, Mango United</div>
+                <div class="item-meta">2020 – Present</div>
+                <p>Founded a farm-to-table sustainable mango company. Generated <span class="highlight">$75,770</span> in revenue and raised <span class="highlight">$53,260</span> for local farmers.</p>
+            </div>
+            <div class="item">
+                <div class="item-title">National App Challenge Winner (2nd Place)</div>
+                <p>Developed and launched an app on the App Store to identify <span class="highlight">reef-safe products</span>.</p>
+            </div>
+        </section>
+
+        <footer>
+            &copy; 2025 Swara Patel • Tampa, FL • Carrollwood Day School IB Program
+        </footer>
+    </div>
+</body>
+</html>
